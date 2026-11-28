@@ -1,3 +1,22 @@
+# Release v1.267.0
+
+**Datum:** 2026-11-28  
+**Items:** 2  
+**Gesamt-Deployment:** core_restart
+
+## Neue Features
+
+- **STG-2.614** — Render German success-balance markdown attribute (`core_restart`)
+- **STG-4.202** — Home dashboard card Erfolgsbilanz next to the existing balance (`yaml_reload`)
+
+## Erforderliche Schritte
+
+1. `yaml_reload`
+1. `core_restart`
+
+
+---
+
 # Release v1.266.0
 
 **Datum:** 2026-11-28  
