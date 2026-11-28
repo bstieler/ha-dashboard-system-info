@@ -1,3 +1,25 @@
+# Release v1.266.0
+
+**Datum:** 2026-11-28  
+**Items:** 3  
+**Gesamt-Deployment:** core_restart
+
+## Neue Features
+
+- **STG-2.612** — Live outage-range KPIs per night (control vs self-use) (`core_restart`)
+- **STG-2.613** — Grid-relief and battery-care benefits with per-hold cost/benefit ratios (`core_restart`)
+
+## Bugfixes
+
+- **STG-2.616** — Control success evaluation recovers when the fresh-install baseline races integration startup (`core_restart`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.265.0
 
 **Datum:** 2026-11-28  
