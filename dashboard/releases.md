@@ -1,3 +1,20 @@
+# Release v1.270.1
+
+**Datum:** 2026-11-29  
+**Items:** 1  
+**Gesamt-Deployment:** core_restart
+
+## Bugfixes
+
+- **STG-2.622** — Outage table explanation names the counted instants precisely (incl. dark days) (`core_restart`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.270.0
 
 **Datum:** 2026-11-29  
