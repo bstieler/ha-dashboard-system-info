@@ -1,3 +1,20 @@
+# Release v1.270.0
+
+**Datum:** 2026-11-29  
+**Items:** 1  
+**Gesamt-Deployment:** core_restart
+
+## Neue Features
+
+- **STG-2.620** — Backfill the 30-night outage coverage table from the recorder (`core_restart`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.269.1
 
 **Datum:** 2026-11-29  
