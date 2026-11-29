@@ -1,3 +1,20 @@
+# Release v1.267.1
+
+**Datum:** 2026-11-29  
+**Items:** 1  
+**Gesamt-Deployment:** yaml_reload
+
+## Technisch
+
+- **STG-4.203** — Remove the old hold balance from the Home dashboard after the parallel run (`yaml_reload`)
+
+## Erforderliche Schritte
+
+1. `yaml_reload`
+
+
+---
+
 # Release v1.267.0
 
 **Datum:** 2026-11-28  

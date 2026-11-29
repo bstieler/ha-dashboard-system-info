@@ -1,5 +1,11 @@
 [
   {
+    "version": "v1.267.1",
+    "date": "2026-11-29",
+    "items": 1,
+    "deployment": "yaml_reload"
+  },
+  {
     "version": "v1.267.0",
     "date": "2026-11-28",
     "items": 2,
