@@ -1,3 +1,23 @@
+# Release v1.269.0
+
+**Datum:** 2026-11-29  
+**Items:** 3  
+**Gesamt-Deployment:** core_restart
+
+## Neue Features
+
+- **STG-2.617** — Rolling 30-night outage duration coverage table, control vs self-use (`core_restart`)
+- **STG-2.619** — Rolling 30-day cost window on the control success sensor (`core_restart`)
+- **STG-4.204** — Home dashboard Statistik view with rolling 30-day cost and outage-coverage tables (`yaml_reload`)
+
+## Erforderliche Schritte
+
+1. `yaml_reload`
+1. `core_restart`
+
+
+---
+
 # Release v1.268.0
 
 **Datum:** 2026-11-29  

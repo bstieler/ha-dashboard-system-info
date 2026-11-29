@@ -2,10 +2,10 @@ type: vertical-stack
 cards:
 - type: markdown
   title: Release History
-  content: '## Release v1.268.0 — 2026-11-29
+  content: '## Release v1.269.0 — 2026-11-29
 
 
-    **Items:** 1 | **Deployment:** core_restart
+    **Items:** 3 | **Deployment:** core_restart
 
 
     ---
@@ -17,6 +17,8 @@ cards:
     | Version | Datum | Items | Deployment |
 
     |---------|-------|-------|------------|
+
+    | v1.268.0 | 2026-11-29 | 1 | core_restart |
 
     | v1.267.1 | 2026-11-29 | 1 | yaml_reload |
 
@@ -36,9 +38,7 @@ cards:
 
     | v1.263.0 | 2026-11-27 | 10 | core_restart |
 
-    | v1.262.2 | 2026-11-27 | 7 | core_restart |
-
-    | _..._ | _612 ältere_ | _Releases_ | _siehe releases/index.html_ |
+    | _..._ | _613 ältere_ | _Releases_ | _siehe releases/index.html_ |
 
     '
 - type: button
