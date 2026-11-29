@@ -1,3 +1,20 @@
+# Release v1.269.1
+
+**Datum:** 2026-11-29  
+**Items:** 1  
+**Gesamt-Deployment:** core_restart
+
+## Bugfixes
+
+- **STG-2.621** — Control success replay seeds every recorder series with its state at the window start (`core_restart`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.269.0
 
 **Datum:** 2026-11-29  
