@@ -1,5 +1,11 @@
 [
   {
+    "version": "v1.271.0",
+    "date": "2026-11-29",
+    "items": 11,
+    "deployment": "core_restart"
+  },
+  {
     "version": "v1.270.1",
     "date": "2026-11-29",
     "items": 1,

@@ -1,3 +1,39 @@
+# Release v1.271.0
+
+**Datum:** 2026-11-29  
+**Items:** 11  
+**Gesamt-Deployment:** core_restart
+
+## Neue Features
+
+- **STG-7.82** — Detached release lane: enqueue a release and return immediately (`none`)
+- **STG-7.83** — Record live-verify evidence into released items asynchronously (`none`)
+- **STG-7.84** — Release train: batch queued items into fewer releases (`none`)
+
+## Bugfixes
+
+- **STG-2.604** — Force-load and release state helpers: survive HA restart (drop initial) (`core_restart`)
+
+## Ops
+
+- **STG-7.78** — Persist per-attempt live-verify details for every run (`none`)
+- **STG-7.79** — Poll live verification at short intervals with readiness-based start (`none`)
+- **STG-7.80** — End the release coordinator window at deploy end and serialize via a verify lock (`none`)
+- **STG-7.81** — Add per-phase timestamps to deploy logs (`none`)
+
+## Test
+
+- **STG-5.32** — Parallel full test runs with pytest-xdist and slow-test fixes (`none`)
+- **STG-5.33** — run_tests.sh --affected: run only tests for changed scope (`none`)
+- **STG-5.34** — Background full test run with per-commit result checked before merge (`none`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.270.1
 
 **Datum:** 2026-11-29  
