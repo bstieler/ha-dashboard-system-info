@@ -1,3 +1,29 @@
+# Release v1.272.0
+
+**Datum:** 2026-11-30  
+**Items:** 5  
+**Gesamt-Deployment:** db_migration
+
+## Neue Features
+
+- **STG-2.625** — Publish shadow self-use SOC as recorder-safe series with backfill and forecast projection (`core_restart, db_migration`)
+- **STG-4.205** — Statistik chart: real vs shadow SOC with episode markers and forecast extension (`yaml_reload`)
+- **STG-7.85** — Release pipeline: refuse a release without a green full-suite result for HEAD (`none`)
+
+## Bugfixes
+
+- **STG-5.35** — Register ha-dashboard-dwd/tests in pytest testpaths and the CI public test list (`none`)
+- **STG-5.36** — test_run_tests_bg worker tests must not inherit an ambient RUN_TESTS_BG_SHA (`none`)
+
+## Erforderliche Schritte
+
+1. `yaml_reload`
+1. `core_restart`
+1. `db_migration`
+
+
+---
+
 # Release v1.271.0
 
 **Datum:** 2026-11-29  

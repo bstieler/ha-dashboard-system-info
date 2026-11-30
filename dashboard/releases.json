@@ -1,5 +1,11 @@
 [
   {
+    "version": "v1.272.0",
+    "date": "2026-11-30",
+    "items": 5,
+    "deployment": "db_migration"
+  },
+  {
     "version": "v1.271.0",
     "date": "2026-11-29",
     "items": 11,
