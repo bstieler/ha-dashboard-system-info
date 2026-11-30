@@ -15,6 +15,7 @@ from typing import Any
 from unittest.mock import MagicMock, patch
 
 import pytest
+from homeassistant.core import HassJob, HassJobType, is_callback
 from homeassistant.util import dt as dt_util
 
 COMPONENT_ROOT = Path(__file__).resolve().parents[1] / "custom_components"
@@ -161,6 +162,25 @@ class TestApiHealthServicePath:
         assert sensor.native_value == "unknown"
         assert sensor.extra_state_attributes["alphaess_status"] == "unknown"
         sensor.async_write_ha_state.assert_called_once()
+
+
+class TestApiHealthEventLoopSafety:
+    """STG-9.17: HA runs non-callback sync jobs of ``async_track_time_interval``
+    in the executor; the stale check then called ``async_write_ha_state`` off
+    the event loop (thread-safety ERROR every 30 min in the live log). Both
+    entry points into ``async_write_ha_state`` must be event-loop callbacks."""
+
+    def test_stale_check_runs_on_the_event_loop(self) -> None:
+        hass, _ = _make_hass()
+        hass.data["api_health"] = {"reports": {}, "listeners": []}
+        sensor = ApiHealthOverallSensor(hass)
+        assert HassJob(sensor._handle_stale_check).job_type is HassJobType.Callback
+
+    def test_report_listener_runs_on_the_event_loop(self) -> None:
+        hass, _ = _make_hass()
+        hass.data["api_health"] = {"reports": {}, "listeners": []}
+        sensor = ApiHealthOverallSensor(hass)
+        assert is_callback(sensor._update_callback)
 
 
 if __name__ == "__main__":

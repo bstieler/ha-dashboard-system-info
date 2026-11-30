@@ -7,7 +7,7 @@ from datetime import datetime, timedelta
 from typing import Any
 
 from homeassistant.components.sensor import SensorEntity
-from homeassistant.core import HomeAssistant
+from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.event import async_track_time_interval
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
@@ -65,6 +65,9 @@ class ApiHealthOverallSensor(SensorEntity):
         self._unsub_stale_check: Callable[[], None] | None = None
 
     def _make_update_callback(self) -> Callable[[], None]:
+        # Event-loop callbacks (STG-9.17): both paths end in
+        # async_write_ha_state, which must never run in an executor thread.
+        @callback
         def _callback() -> None:
             state, attrs = _compute_and_build(self._store)
             self._attr_native_value = state
@@ -73,8 +76,14 @@ class ApiHealthOverallSensor(SensorEntity):
 
         return _callback
 
+    @callback
     def _handle_stale_check(self, _now: datetime) -> None:
-        """Periodic re-evaluation so stale reports age out without new data."""
+        """Periodic re-evaluation so stale reports age out without new data.
+
+        Must be a ``@callback``: ``async_track_time_interval`` runs plain sync
+        jobs in the executor, and the state write below would then happen off
+        the event loop (thread-safety ERROR every interval, STG-9.17).
+        """
         self._update_callback()
 
     async def async_added_to_hass(self) -> None:
