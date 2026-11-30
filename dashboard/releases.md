@@ -1,3 +1,21 @@
+# Release v1.272.2
+
+**Datum:** 2026-11-30  
+**Items:** 2  
+**Gesamt-Deployment:** core_restart
+
+## Bugfixes
+
+- **STG-2.626** — alphaess_evaluation: load HA Stores before the update_before_add update and recompute plan-curve consumers on availability (`core_restart`)
+- **STG-9.17** — api_health: stale-check timer writes state from an executor thread (`core_restart`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.272.1
 
 **Datum:** 2026-11-30  
