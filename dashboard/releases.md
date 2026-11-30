@@ -1,3 +1,20 @@
+# Release v1.272.1
+
+**Datum:** 2026-11-30  
+**Items:** 1  
+**Gesamt-Deployment:** core_restart
+
+## Bugfixes
+
+- **STG-7.89** — Triage red live verification v1.272.0 (`core_restart`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.272.0
 
 **Datum:** 2026-11-30  
