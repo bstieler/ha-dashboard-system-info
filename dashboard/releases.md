@@ -1,3 +1,21 @@
+# Release v1.272.3
+
+**Datum:** 2026-12-02  
+**Items:** 2  
+**Gesamt-Deployment:** core_restart
+
+## Bugfixes
+
+- **STG-2.627** — Success ledger: credit the battery-stored lead of gap-interrupted episodes (`core_restart`)
+- **STG-2.628** — Control success: an HA restart must not interrupt the open episode (defer live bucket until counters load) (`core_restart`)
+
+## Erforderliche Schritte
+
+1. `core_restart`
+
+
+---
+
 # Release v1.272.2
 
 **Datum:** 2026-11-30  
