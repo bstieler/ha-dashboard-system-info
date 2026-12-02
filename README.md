@@ -43,7 +43,8 @@ Documented deviations from the default card set in `dashboard/system_info.yaml`:
 - **Markdown documentation blocks** (no UI elements): deploy overview table,
   API external-connections table, Tado warning log tail, PV capacity
   bandwidths, and the generated `releases_card.yaml` include (written by the
-  release pipeline, intentionally not restructured).
+  release pipeline into the superproject's `release-notes/` and deployed by
+  the `release-notes-*` projects, STG-7.86; not owned by this project).
 - **Core `entities` cards** for dense diagnostic groups (attribute rows and
   fault registers): Druckerstatus, Trommeln/Komponenten, Batterie,
   Netz & Energie, Analyse/Prognose, Speicher-Kapazitaet, Generator/Strings,
