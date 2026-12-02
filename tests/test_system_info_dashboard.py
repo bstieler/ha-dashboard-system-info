@@ -93,10 +93,13 @@ class TestSystemInfoViewIncludes:
             for template in sorted(includes):
                 assert template in templates_by_target
                 assert templates_by_target[template] in project.get("depends_on", [])
-        # The System view also includes the generated releases card.
+        # The System view also includes the generated releases card. The card is
+        # owned by the superproject (release-notes/, STG-7.86) and deployed by its
+        # own dependency-free project: the view must NOT depend on it, otherwise
+        # every release would pull the whole system-info chain back in.
         system_project = self.by_source["ha-dashboard-system-info/dashboard/system_info_system.yaml"]
         assert "releases_card.yaml" in (DASHBOARD_YAML.parent / "system_info_system.yaml").read_text(encoding="utf-8")
-        assert "ha-dashboard-system-info-releases-card" in system_project.get("depends_on", [])
+        assert not any("releases" in dep for dep in system_project.get("depends_on", []))
 
     def test_project_smoke_checks_cover_view_files(self) -> None:
         project = json.loads((BASE_DIR / "project.yaml").read_text(encoding="utf-8"))
