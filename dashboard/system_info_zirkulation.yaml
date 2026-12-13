@@ -426,6 +426,8 @@ sections:
             state: "on"
         card:
           type: custom:apexcharts-card
+          grid_options:
+            rows: auto
           apex_config: !include templates/apexcharts_standard.yaml
           header:
             show: true

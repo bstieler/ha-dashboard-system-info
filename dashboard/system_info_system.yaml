@@ -61,6 +61,8 @@ sections:
         heading_style: title
         icon: mdi:chart-timeline-variant
       - type: custom:apexcharts-card
+        grid_options:
+          rows: auto
         apex_config: !include templates/apexcharts_standard.yaml
         header:
           show: true
@@ -73,6 +75,8 @@ sections:
             color: "#4C9EEB"  # token: --zs7-accent
 
       - type: custom:apexcharts-card
+        grid_options:
+          rows: auto
         apex_config: !include templates/apexcharts_standard.yaml
         header:
           show: true
@@ -97,6 +101,8 @@ sections:
             color: "#9B6DE0"  # token: --zs7-battery
 
       - type: custom:apexcharts-card
+        grid_options:
+          rows: auto
         apex_config: !include templates/apexcharts_standard.yaml
         header:
           show: true
@@ -109,6 +115,8 @@ sections:
             color: "#4C9EEB"  # token: --zs7-accent
 
       - type: custom:apexcharts-card
+        grid_options:
+          rows: auto
         apex_config: !include templates/apexcharts_standard.yaml
         header:
           show: true
@@ -121,6 +129,8 @@ sections:
             color: "#4C9EEB"  # token: --zs7-accent
 
       - type: custom:apexcharts-card
+        grid_options:
+          rows: auto
         apex_config: !include templates/apexcharts_standard.yaml
         header:
           show: true
