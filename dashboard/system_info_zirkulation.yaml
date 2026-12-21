@@ -426,7 +426,6 @@ sections:
             state: "on"
         card:
           type: custom:apexcharts-card
-          config_templates: v2
           grid_options:
             rows: auto
           apex_config: !include templates/apexcharts_standard.yaml
@@ -440,6 +439,7 @@ sections:
               type: area
               curve: stepline
               opacity: 0.4
+              fade: false
               transform: "return x === 'on' ? 1 : 0;"
               color: "#4CB8E0"  # token: --zs7-water
             - entity: sensor.zs7_circ_selected_switch_state
@@ -447,6 +447,7 @@ sections:
               type: area
               curve: stepline
               opacity: 0.4
+              fade: false
               transform: "return x === 'on' ? 1 : 0;"
               color: "#3FB96B"  # token: --zs7-ok
 
