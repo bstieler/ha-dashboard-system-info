@@ -12,6 +12,11 @@ apexcharts_card_templates:
       show: false
       show_states: false
       colorize_states: false
+    # STG-4.215: needs apexcharts-card >= 3.0 (unknown key in 2.5.1).
+    modern_tooltip:
+      enabled: false
+    all_series_config:
+      curve: smooth
 views:
   - !include system_info_system.yaml
 
