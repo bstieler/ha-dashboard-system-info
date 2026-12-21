@@ -3,20 +3,6 @@
 # (system_info_<view>.yaml) loaded as view-level includes; each one is
 # deployed next to this file by its own deploy project (deploy/projects.json).
 title: System
-apexcharts_card_templates:
-  # STG-4.214: keeps the apexcharts-card 2.x look after the 3.x update
-  # (docs/design-system.md, apexcharts-card 3.x preparation). Works on 2.5.1 too.
-  v2:
-    layout: classic
-    header:
-      show: false
-      show_states: false
-      colorize_states: false
-    # STG-4.215: needs apexcharts-card >= 3.0 (unknown key in 2.5.1).
-    modern_tooltip:
-      enabled: false
-    all_series_config:
-      curve: smooth
 views:
   - !include system_info_system.yaml
 
