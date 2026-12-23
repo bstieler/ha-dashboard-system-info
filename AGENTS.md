@@ -15,6 +15,7 @@
   - `dashboard/system_info_legacy.yaml`
   - `packages/sensors_system_info.yaml`
   - `packages/ha_dashboard_system_info.yaml`
+  - `custom_components/api_health/` and `custom_components/rpi_power/`
 - The consolidated System dashboard (STG-4.102) renders — but does not own —
   entities of `ha-circulation-pump`, `ha-dashboard-zs7status`,
   `ha-pv-config`/`ha-alphaess-package` and `ha-dashboard-energy`. New foreign

@@ -26,6 +26,12 @@ Eigenstaendiges Home-Assistant-Subprojekt fuer das Dashboard `System`.
   - command_line- und Template-Sensoren fuer CPU, Speicher, Disk und Uptime
 - `packages/ha_dashboard_system_info.yaml`
   - YAML-Dashboard-Registrierung fuer `system-info`
+- `custom_components/api_health/`
+  - integration behind the `sensor.api_health_*` status of the external
+    interfaces; deploy ID `ha-dashboard-system-info-api-health-component`
+- `custom_components/rpi_power/`
+  - Raspberry Pi under-voltage check (`binary_sensor.rpi_power`); deploy ID
+    `ha-dashboard-system-info-rpi-power-component`
 
 ## Cross-project coupling (read-only)
 
@@ -58,6 +64,14 @@ Deployment erfolgt ueber das Superprojekt `ha-config`:
 ```bash
 cd /Users/bjoern/dev/ha-dev/ha-config
 ./scripts/deploy_ha_raspi.sh --project ha-dashboard-system-info-package --with-deps
+```
+
+The command ships both custom components. Prerequisite: the System view
+includes `releases_card.yaml`, which belongs to `release-notes` and is not part
+of this command. On a fresh system deploy it first:
+
+```bash
+./scripts/deploy_ha_raspi.sh --project release-notes-package --with-deps
 ```
 
 Release-relevanter Deploy mit Contract-/Smoke-Verifikation:
