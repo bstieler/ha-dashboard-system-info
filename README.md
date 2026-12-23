@@ -30,7 +30,7 @@ Eigenstaendiges Home-Assistant-Subprojekt fuer das Dashboard `System`.
   - integration behind the `sensor.api_health_*` status of the external
     interfaces; deploy ID `ha-dashboard-system-info-api-health-component`
 - `custom_components/rpi_power/`
-  - Raspberry Pi under-voltage check (`binary_sensor.rpi_power`); deploy ID
+  - Raspberry Pi under-voltage check; deploy ID
     `ha-dashboard-system-info-rpi-power-component`
 
 ## Cross-project coupling (read-only)
